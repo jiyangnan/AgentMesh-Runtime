@@ -13,7 +13,7 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://runtime.agentmesh360.com/zh/</loc>
+    <loc>https://runtime.agentmesh360.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://runtime.agentmesh360.com/zh/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://runtime.agentmesh360.com/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://runtime.agentmesh360.com/ja/" />
