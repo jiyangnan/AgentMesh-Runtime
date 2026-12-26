@@ -3,9 +3,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).parents[1]
 PAGES = {
-    "index.html": ("en", "https://agentmesh360.com/app/#pricing"),
+    "index.html": ("zh-CN", "https://agentmesh360.com/app/?lang=zh-CN#pricing"),
     "zh/index.html": ("zh-CN", "https://agentmesh360.com/app/?lang=zh-CN#pricing"),
-    "en/index.html": ("en", "https://agentmesh360.com/app/#pricing"),
+    "en/index.html": ("en", "https://agentmesh360.com/app/?lang=en#pricing"),
     "ja/index.html": ("ja", "https://agentmesh360.com/app/?lang=ja#pricing"),
     "ko/index.html": ("ko", "https://agentmesh360.com/app/?lang=ko#pricing"),
 }
@@ -28,7 +28,7 @@ def test_localized_sites_offer_an_optional_agentmesh360_pass() -> None:
 
 def test_pass_copy_preserves_the_local_free_runtime_boundary() -> None:
     localized_boundary_copy = {
-        "index.html": "Runtime stays free, local, and account-free",
+        "index.html": "Runtime 本地免费且无需账户",
         "zh/index.html": "Runtime 本地免费且无需账户",
         "en/index.html": "Runtime stays free, local, and account-free",
         "ja/index.html": "Runtime はローカルで無料、アカウント不要",
